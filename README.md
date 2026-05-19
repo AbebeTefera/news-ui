@@ -47,7 +47,7 @@ A modern, responsive user interface for the Afrolink News API. Built with **Reac
 
 - Node.js **18+** (recommended 22 for frontend)
 - npm or yarn
-- Backend API running at `http://localhost:3000` (see [backend README](../news-api/README.md))
+- Backend API running at `http://localhost:3000` (see [backend repository](https://github.com/AbebeTefera/news-api/README.md))
 
 ### Installation
 
