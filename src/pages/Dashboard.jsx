@@ -35,7 +35,9 @@ export default function Dashboard() {
           if (!articleId) return null;
           return (
             <div key={articleId} className="border p-4 rounded">
-              <h2 className="text-xl font-semibold">{art.title}</h2>
+              <h2 className="text-xl font-semibold">
+                <Link to={`/article/${articleId}`} className="hover:text-blue-600 text-blue-700">{art.title}</Link>
+              </h2>
               <p>Status: <span className={art.status === 'Published' ? 'text-green-600' : 'text-yellow-600'}>{art.status || 'Unknown'}</span></p>
               <p>Total Views: {art.totalViews}</p>
               <p>Created: {new Date(art.createdAt).toLocaleDateString()}</p>
